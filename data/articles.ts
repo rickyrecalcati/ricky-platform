@@ -1162,6 +1162,73 @@ const appLovinBusinessBreakdownSections: ArticleContentSection[] = [
   },
 ];
 
+const balanceSheetIssue015Sections: ArticleContentSection[] = [
+  {
+    heading: "The week in markets",
+    body: [
+      "Stocks recovered this week, but the price of money moved against them. The S&P 500 gained 2.5% to end a four-week losing streak, the Nasdaq rose 2.3% and the Dow added 2.1%. Every major S&P sector finished higher. Monday supplied most of the momentum, when buyers returned after the previous week's sharp sell-off and carried the index to a 2.35% gain in a single session.",
+      "The bond market delivered the less comfortable version of the week. The 10-year Treasury yield climbed from roughly 4.86% to 5.15%, rising during every session. The 2-year yield also moved sharply higher as investors concluded that another Federal Reserve increase in December was becoming difficult to avoid.",
+      "Those two markets can disagree for a while. Equities can rebound from oversold conditions even as borrowing costs rise, particularly when investors believe corporate earnings will remain strong. The tension cannot be ignored indefinitely, however. A government bond yielding more than 5% competes directly with equities for capital and raises the hurdle applied to every investment whose profits sit years in the future.",
+    ],
+    table: {
+      headers: ["Index / Asset", "Level", "Weekly move"],
+      rows: [
+        ["S&P 500", "7,561.67", "+2.5%"],
+        ["Nasdaq", "25,136.27", "+2.3%"],
+        ["Dow Jones", "52,347.55", "+2.1%"],
+        ["Russell 2000", "2,790.49", "+1.3%"],
+        ["Bitcoin", "~$68,250", "Down roughly 10%"],
+        ["Gold", "~$3,888/oz", "Down roughly 4.6%"],
+        ["WTI crude", "$88.56/bbl", "Down roughly 2.5%"],
+        ["10-year Treasury yield", "5.15%", "Up roughly 29 basis points"],
+      ],
+    },
+    quote:
+      "Stocks rose 2.5% while the 10-year Treasury yield climbed almost 30 basis points. The rebound was real, but so was the increase in the rate against which every risky asset must compete.",
+  },
+  {
+    heading: "Inflation changed the rate calculation",
+    body: [
+      "October's consumer price index rose 0.4%, above the 0.3% consensus forecast. Core inflation increased 0.3% for a third consecutive month. Producer prices added another warning on Friday: final-demand prices rose 0.3% during October and 6.5% over the previous twelve months, the largest annual increase since November 2022.",
+      "Federal Reserve Governor Christopher Waller had set out the decision clearly before the CPI release. He said he was already leaning toward a quarter-point increase in December, but a core reading around 0.3% or higher could justify considering a half-point move. The data landed directly on that threshold.",
+      "Markets responded by lifting yields across the curve. That reaction matters because inflation affects investors twice. It reduces the purchasing power of future cash flows and encourages central banks to demand a higher return for waiting. Businesses then face a higher financing cost at the same time as investors apply a lower present value to distant earnings.",
+      "A strong stock-market week did not resolve any of that. It showed that investors were willing to buy after a difficult month. The bond market showed that the conditions surrounding those investments had become more demanding.",
+    ],
+  },
+  {
+    heading: "Nvidia revealed the value of a person",
+    body: [
+      "Nvidia supplied the week's largest company-specific shock. Jensen Huang resigned as president, chief executive and a director on Thursday. Chief financial officer Colette Kress became interim chief executive, while Harvey Jones was appointed chair and the board began searching for a permanent successor.",
+      "Nvidia's shares fell sharply after the announcement and finished the week down roughly 13%. The response was not simply a judgment about one executive departure. Huang helped build Nvidia over 33 years and became inseparable from its strategy, technical culture and relationship with investors. The market had been valuing those qualities alongside the company's chips, software and cash flow.",
+      "This is what makes key-person risk difficult to see in conventional financial analysis. A founder's judgment, credibility and ability to attract talent do not appear as assets on the balance sheet. Their absence can still remove substantial value in a day because the organisation must prove that its advantages belong to the institution rather than the individual.",
+      "Nvidia remains a formidable business with an experienced leadership team, a vast developer ecosystem and deep customer relationships. The question has changed nonetheless. Investors must now assess how much of its execution was embedded in repeatable systems and how much depended on the person who designed them.",
+    ],
+  },
+  {
+    heading: "The AI trade rotated rather than disappeared",
+    body: [
+      "Nvidia's decline did not pull the entire semiconductor group down with it. AMD gained roughly 19% over the week and Broadcom rose about 18%, even after both gave back some of their gains on Friday. Investors did not abandon the demand for AI computing. They redistributed some of the value previously concentrated in its dominant supplier.",
+      "That distinction matters. A structural trend can remain intact while the company that captured most of its early value becomes less dominant. Competition, customer demand for second suppliers and a sudden leadership change can alter how the profit pool is divided without ending the underlying investment cycle.",
+      "The rotation also exposes the danger of treating a theme and its largest stock as the same investment. Artificial intelligence may continue reshaping corporate spending for years while returns move among chip designers, networking companies, cloud providers, power producers and software businesses. Correctly identifying the trend does not guarantee that the current leader will keep the largest share of its economics.",
+    ],
+  },
+  {
+    heading: "Five percent found the assets without cash flow",
+    body: [
+      "Gold fell roughly 4.6% and Bitcoin lost about 10%. Neither asset produces cash flow, so a rapid rise in government-bond yields increases the opportunity cost of holding them. The stronger dollar added another source of pressure.",
+      "Their declines do not settle the long-term arguments for either asset. They do show why labels such as safe haven, inflation hedge and digital gold can become misleading when used as predictions for a particular week. Prices respond to positioning, liquidity and the alternatives available at that moment. This week, an investor could earn more than 5% from a 10-year Treasury while waiting.",
+      "Oil moved lower too, with WTI ending near $88.56 and Brent around $95.84. The decline offered some relief after the previous surge, but it was not enough to change the inflation debate. Energy remained expensive and the October data showed that price pressure had spread well beyond a single commodity.",
+    ],
+  },
+  {
+    heading: "The lesson",
+    body: [
+      "Key-person risk belongs in the valuation, even when it never appears in the accounts. Every organisation has knowledge, trust or authority concentrated in particular people. Sometimes it is the founder who defines strategy. Sometimes it is the operator who understands a critical process, the salesperson who owns the customer relationship or the engineer who knows why the system works. The risk remains quiet until that person leaves and the business discovers which capabilities were never transferred.",
+      "The useful question is not whether someone is important. Good businesses need important people. Ask whether their knowledge has been documented, whether relationships extend beyond one individual and whether another person can make the next decision without guessing. Succession is not merely an eventual leadership concern. It is part of the operating system and, whether investors acknowledge it or not, part of the price.",
+    ],
+  },
+];
+
 const balanceSheetIssue014Sections: ArticleContentSection[] = [
   {
     heading: "The week in markets",
@@ -1922,6 +1989,101 @@ export const articles: Article[] = [
         href: "/resources/business-health-scorecard",
         description:
           "Assess the operating strength, financial health and resilience of a business before the headline numbers hide the risks.",
+      },
+    ],
+  },
+  {
+    slug: "balance-sheet-015-when-stocks-and-bonds-disagree",
+    title: "Balance Sheet #015: When Stocks and Bonds Disagree",
+    cardTitle: "Issue 015: When Stocks and Bonds Disagree",
+    cardExcerpt:
+      "Stocks rebounded while Treasury yields surged. Nvidia's leadership shock added another question: how much value can depend on one person?",
+    category: "Finance",
+    tags: [
+      "Balance Sheet",
+      "Markets",
+      "Inflation",
+      "Interest Rates",
+      "Treasury Yields",
+      "Nvidia",
+      "Artificial Intelligence",
+      "Key-Person Risk",
+      "Bitcoin",
+      "Gold",
+      "Investing",
+      "Finance",
+    ],
+    series: "Balance Sheet",
+    seriesDescription:
+      "A weekly review of the most important developments across markets, business and investing, with context, interpretation and a long-term perspective.",
+    issueNumber: 15,
+    weekCovered: "Week of November 9-13, 2026",
+    weekEnding: "2026-11-13",
+    headline: "Stocks recovered. The cost of money did not.",
+    featured: true,
+    excerpt:
+      "Stocks rebounded while Treasury yields surged. Nvidia's leadership shock added another question: how much value can depend on one person?",
+    metaTitle: "Balance Sheet #015: When Stocks and Bonds Disagree",
+    metaDescription:
+      "Balance Sheet #015 examines rising Treasury yields, stubborn inflation, Nvidia's leadership change and why key-person risk belongs in every valuation.",
+    date: "2026-11-15",
+    readingTime: estimateReadingTime(
+      "Balance Sheet #015: When Stocks and Bonds Disagree",
+      "Stocks rebounded while Treasury yields surged. Nvidia's leadership shock added another question: how much value can depend on one person?",
+      balanceSheetIssue015Sections,
+    ),
+    author: "Ricky Recalcati",
+    pullQuote:
+      "Stocks rose 2.5% while the 10-year Treasury yield climbed almost 30 basis points. The rebound was real, but so was the increase in the rate against which every risky asset must compete.",
+    sections: balanceSheetIssue015Sections,
+    sources: [
+      {
+        title: "Associated Press, How major U.S. stock indexes fared November 13, 2026",
+        href: "https://apnews.com/article/12c1e8155fb85c3c7b09e058ed6d3c74",
+      },
+      {
+        title: "U.S. Bureau of Labor Statistics, Consumer Price Index for October 2026",
+        href: "https://www.bls.gov/news.release/cpi.nr0.htm",
+      },
+      {
+        title: "U.S. Bureau of Labor Statistics, Producer Price Index for October 2026",
+        href: "https://www.bls.gov/news.release/ppi.nr0.htm",
+      },
+      {
+        title: "Federal Reserve, Governor Waller on the economic outlook",
+        href: "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+      },
+      {
+        title: "NVIDIA, NVIDIA Announces CEO Transition",
+        href: "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
+      },
+      {
+        title: "Associated Press, Wall Street reacts to Nvidia's leadership transition",
+        href: "https://apnews.com/article/8bf08407eafe1655ed73112f7494029a",
+      },
+      {
+        title: "InvesTech Research, Daily market data for November 13, 2026",
+        href: "https://www.investech.com/daily-data/",
+      },
+    ],
+    relatedContent: [
+      {
+        title: "Balance Sheet #014: The AI Trade Found Its Funding Limit",
+        href: "/articles/balance-sheet-014-ai-trade-funding-limit",
+        description:
+          "The previous issue on AI capital spending, free cash flow and the higher standard now applied to growth.",
+      },
+      {
+        title: "Balance Sheet #010: Five Percent Changes the Math",
+        href: "/articles/balance-sheet-010-five-percent-changes-the-math",
+        description:
+          "Why a Treasury yield near 5% changes the valuation and financing arithmetic for long-duration assets.",
+      },
+      {
+        title: "Why Broadcom Is No Longer Just a Chip Company",
+        href: "/articles/why-broadcom-is-no-longer-just-a-chip-company",
+        description:
+          "A closer look at infrastructure, customer concentration and the business economics behind the AI chip cycle.",
       },
     ],
   },
