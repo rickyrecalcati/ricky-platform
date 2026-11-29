@@ -1162,6 +1162,79 @@ const appLovinBusinessBreakdownSections: ArticleContentSection[] = [
   },
 ];
 
+const balanceSheetIssue016Sections: ArticleContentSection[] = [
+  {
+    heading: "The week in markets",
+    body: [
+      "The S&P 500 rose 5.6% in four trading sessions, its strongest week since April 2025. The Nasdaq gained 6.7% and the Russell 2000 rose 6.5%. Thursday's Thanksgiving closure makes the week easy to compress into a headline, but the gains came through a rally on Monday, sharp swings midweek and another rise on Friday. The path matters because a weekly return records where buyers and sellers met at either end. It tells you little about how consistently they agreed in between.",
+      "Small caps gaining almost as much as the Nasdaq is a useful check on the idea that this was simply a bounce in AI stocks. The rally reached beyond the largest technology companies. Even so, broader gains tell us where prices moved, not how much the earnings outlook improved. A business with debt coming due still has to refinance it, whatever its stock did on Friday."
+    ],
+    table: {
+      headers: [
+        "Index",
+        "Friday close",
+        "Weekly move"
+      ],
+      rows: [
+        [
+          "S&P 500",
+          "7,297.49",
+          "+5.6%"
+        ],
+        [
+          "Nasdaq Composite",
+          "24,129.50",
+          "+6.7%"
+        ],
+        [
+          "Dow Jones",
+          "50,774.94",
+          "+5.5%"
+        ],
+        [
+          "Russell 2000",
+          "2,750.30",
+          "+6.5%"
+        ]
+      ]
+    }
+  },
+  {
+    heading: "What the breadth tells us",
+    body: [
+      "There are two useful comparisons in the table. The Nasdaq led the week, but the Dow and the Russell 2000 both advanced substantially. That makes it harder to describe the rebound as a handful of large technology companies pulling everyone else along. It also shows why the next comparison matters more: whether a wider group of businesses can sustain their earnings when investors are less inclined to buy simply because prices have fallen.",
+      "Starting prices matter here. If a stock falls from $100 to $80 and then gains 10%, it ends at $88. The rebound is worthwhile for someone who bought at $80, but it leaves the original holder well short of where they began. A big weekly percentage can tell you as much about the price at the start of the week as it does about the outlook at the end.",
+    ],
+  },
+  {
+    heading: "Nvidia and the difference between a company and a theme",
+    body: [
+      "The company-level detail makes that distinction clearer. Reuters reported that Nvidia fell on Friday even as beaten-down AI shares helped lift the broader market. A rebound across a theme can coexist with pressure on one of its biggest names. For an investor, the useful questions remain company-specific. What has changed in customer demand, how much capital will it take to serve that demand, and what does the current price already assume?",
+      "The previous issue looked at how much of Nvidia's value investors associated with its leadership. This week offers a related test from a different direction. An investor who expects demand for AI computing to grow still has to decide which supplier can turn that demand into cash, how much bargaining power its customers have and how much growth is already in the price. The same view of the industry can lead to different views of individual businesses.",
+    ],
+  },
+  {
+    heading: "What a higher share price can change",
+    body: [
+      "Imagine two businesses whose shares rise by the same amount. One can finance expansion from customer receipts. The other needs to raise capital before its next project can earn a dollar. A stronger share price may give the second business more options, but until financing is secured on workable terms, its project still faces the same hurdle. That difference can be invisible in a weekly chart and decisive over several years.",
+      "There is a point at which a rally can change the economics. A company that issues equity at a higher price can raise the same amount with fewer new shares, leaving existing owners with a larger stake than they would have retained in a cheaper issue. If that money funds a project with worthwhile returns, the change has substance. The question is whether management can use the improved terms before they disappear, and whether the project merits the money in the first place.",
+    ],
+  },
+  {
+    heading: "What I would watch next",
+    body: [
+      "The market would give me more reason to take the rebound seriously if the improvement showed up in company guidance, customer commitments or financing terms. A supplier selling more equipment is one piece of evidence. Its customers earning enough from that equipment to order again is stronger evidence. Over time, repeat orders paid for out of operating cash tell me more about an investment cycle than a week of rising share prices.",
+      "That distinction also helps when the market goes the other way. A falling price can create room for a mistake in your forecast if the company's cash generation holds up. It can also reflect a real deterioration that the last earnings release has yet to capture. The work is to identify which part of your original case is exposed, then look for evidence in the business itself.",
+    ]
+  },
+  {
+    heading: "One lesson",
+    body: [
+      "I find it useful to revisit the assumptions behind a valuation before revisiting the valuation itself. If a customer renewed, a project started earning cash or a refinancing removed a deadline, there is something concrete to update. Write down what changed and which part of your forecast it affects. If that exercise leaves the forecast where it was, the rally has given you a new price for the same set of expectations.",
+    ]
+  }
+];
+
 const balanceSheetIssue015Sections: ArticleContentSection[] = [
   {
     heading: "The week in markets",
@@ -1906,6 +1979,28 @@ const uberDeepDiveSections: ArticleContentSection[] = [
 ];
 
 export const articles: Article[] = [
+  {
+    slug: "balance-sheet-016-what-a-rebound-can-tell-you",
+    title: "Balance Sheet #016: What a Rebound Can Tell You",
+    cardTitle: "Issue 016: What a Rebound Can Tell You",
+    category: "Finance",
+    series: "Balance Sheet",
+    issueNumber: 16,
+    weekCovered: "Week of November 23-27, 2026",
+    weekEnding: "2026-11-27",
+    featured: true,
+    excerpt: "The S&P 500 gained 5.6% in a shortened trading week. The rebound gave investors a reason to revisit their assumptions about earnings, financing and risk.",
+    metaTitle: "Balance Sheet #016: What a Rebound Can Tell You",
+    metaDescription: "The S&P 500 gained 5.6% in a shortened trading week. The rebound gave investors a reason to revisit their assumptions about earnings, financing and risk.",
+    date: "2026-11-30",
+    author: "Ricky Recalcati",
+    readingTime: estimateReadingTime("Balance Sheet #016: What a Rebound Can Tell You", balanceSheetIssue016Sections),
+    sections: balanceSheetIssue016Sections,
+    sources: [
+      { title: "Associated Press, November 27 market closes", href: "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2" },
+      { title: "Reuters, Wall Street ends higher in volatile week", href: "https://www.kitco.com/news/off-the-wire/2026-11-27/wall-street-ends-higher-battered-ai-stocks-gain-volatile-week" },
+    ],
+  },
   {
     slug: "how-applovin-built-an-ad-empire-without-owning-the-audience",
     title: "How AppLovin Built an Ad Empire Without Owning the Audience",
