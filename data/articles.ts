@@ -1978,7 +1978,75 @@ const uberDeepDiveSections: ArticleContentSection[] = [
   },
 ];
 
+const visaBusinessBreakdownSections: ArticleContentSection[] = [
+  {
+    heading: "The logo tells you less than the routing",
+    body: [
+      "At the checkout, the Visa logo is the most visible part of an arrangement most shoppers never have to think about. A bank issued the card, another institution serves the merchant, and a network passes messages between them so the sale can be authorised and settled. Visa earns money from that arrangement without generally lending the cardholder the money. The issuer usually bears the consumer credit risk. It also generally receives the interchange fee, which is distinct from Visa's network revenue.",
+      "That distinction matters when assessing what a merchant pays. The total charge can include interchange, network fees and the merchant's payment provider fees. Treating the entire amount as Visa's revenue makes its economics look simpler than they are and obscures which part of the payment chain a new rule or competitor might affect.",
+    ],
+  },
+  {
+    heading: "How scale becomes useful",
+    body: [
+      "A bank wants to issue a card its customers can use in as many places as possible. Merchants want to accept the cards their customers already carry. Each new participant makes the network more useful to the others, but availability alone does not explain the advantage. Payment providers also need dependable authorisation, settlement and rules for handling disputes across institutions that would otherwise have to agree on these things separately.",
+      "Visa processed about 281 billion transactions in fiscal 2026, up 9% from the prior year. Net revenue rose 15% to $45.9 billion. The difference between those growth rates should not be read as a change in the price of a single swipe. Service fees, processing, cross-border activity and other services are driven by different measures. A shift in the composition of payments can move revenue even when the transaction count tells a steadier story.",
+    ],
+  },
+  {
+    heading: "What Visa pays for distribution",
+    body: [
+      "Visa reported $18.3 billion in client incentives for fiscal 2026, up 16%. These incentives reduce reported revenue and help Visa secure or grow payment volume and acceptance. A bank choosing where to route a portfolio has choices, and a large customer can ask for some of the commercial value the network expects to earn. A high incentive bill can therefore be consistent with a strong network and with real bargaining power on the other side of the table.",
+      "The useful comparison is between what the incentive buys and what Visa keeps after paying it. A costly renewal may be worthwhile if it secures years of profitable volume. If more incentives are consistently needed to hold the same business, the transaction count can look healthy while the economics of keeping that traffic deteriorate.",
+    ],
+  },
+  {
+    heading: "Where the case for owning it comes from",
+    body: [
+      "The case rests on the network's usefulness enduring as payments change. A wallet that uses an underlying Visa credential can change the checkout experience while leaving the network involved. Fraud tools and other services give Visa another way to earn money from institutions that already use its infrastructure. If those services deepen relationships and net revenue grows alongside transactions, investors have a reason to expect the business to remain profitable even as the interface changes.",
+      "Visa spent about $20.5 billion repurchasing shares and paid $5.1 billion in dividends in fiscal 2026. Buybacks make the price of the shares an operating decision for management as well as an investment decision for shareholders. For continuing owners, buying back stock creates value only when the price is attractive relative to what the company can earn over time and to the alternatives for that capital.",
+    ],
+  },
+  {
+    heading: "When waiting or selling makes sense",
+    body: [
+      "The clearest competitive threat is a payment that settles on a different rail. Account-to-account payments can bypass the card network altogether. The question is where they can offer merchants lower costs while still providing the speed, convenience and protections customers expect. Visa also discloses litigation and regulatory risks. Even with rising volumes, changes to routing rules or fees could alter how much of each transaction's value the network retains.",
+      "Valuation can make waiting sensible even if the operating case holds. Visa earned $12.32 per diluted share on a GAAP basis in fiscal 2026. At hypothetical prices of $300 and $400, that is about 24 and 32 times trailing earnings, respectively. These are illustrative prices, and reported earnings include items that may not recur. The comparison shows how much more an investor is paying for the same starting earnings at the higher price. A current holder has the same question as a prospective buyer: what growth and durability would justify owning the stock from today's price?",
+    ],
+  },
+  {
+    heading: "What would change my view",
+    body: [
+      "I would follow processed transactions, cross-border volume and net revenue together, with particular attention to incentives. Volume growth alongside durable net revenue strengthens the ownership case. Several reporting periods of weaker monetisation, more expensive renewals or evidence that large merchants are routing meaningful volume elsewhere would make me revisit it. A lower share price would matter only after checking whether those changes had impaired the business.",
+      "Visa's advantage is easy to see in how little thought a card payment requires. The investment question takes longer to answer: how much of the value created by that convenience can Visa retain, and how much of it is already reflected in the share price?",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "visa-price-of-staying-on-the-payment-route",
+    title: "Visa and the Price of Staying on the Payment Route",
+    excerpt: "Visa earns money when payments cross its network. Its client incentives show what it pays to keep that traffic, and where investors should look for pressure.",
+    category: "Business",
+    series: "Business Breakdown",
+    seriesDescription: "A weekly analysis of the strategy, economics and operating decisions behind notable companies.",
+    tags: ["Visa", "Payments", "Strategy", "Investing"],
+    featured: true,
+    metaTitle: "Visa and the Price of Staying on the Payment Route",
+    metaDescription: "Visa earns money when payments cross its network. Its client incentives show what it pays to keep that traffic, and where investors should look for pressure.",
+    date: "2026-12-02",
+    readingTime: estimateReadingTime("Visa and the Price of Staying on the Payment Route", visaBusinessBreakdownSections),
+    author: "Ricky Recalcati",
+    sections: visaBusinessBreakdownSections,
+    sources: [
+      { title: "Visa fiscal 2026 Form 10-K", href: "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm" },
+      { title: "Visa fiscal fourth-quarter and full-year 2026 results", href: "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm" },
+    ],
+    relatedContent: [
+      { title: "How AppLovin Built an Ad Empire Without Owning the Audience", href: "/articles/how-applovin-built-an-ad-empire-without-owning-the-audience", description: "Another look at the economics of a platform that connects buyers and sellers." },
+    ],
+  },
   {
     slug: "balance-sheet-016-what-a-rebound-can-tell-you",
     title: "Balance Sheet #016: What a Rebound Can Tell You",
