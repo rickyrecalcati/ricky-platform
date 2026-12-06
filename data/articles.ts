@@ -2023,7 +2023,87 @@ const visaBusinessBreakdownSections: ArticleContentSection[] = [
   },
 ];
 
+const balanceSheetIssue017Sections: ArticleContentSection[] = [
+  {
+    heading: "The week in markets",
+    body: [
+      "The S&P 500 ended Friday at 7,297.07. A week earlier it had closed at 7,297.49. You could round those numbers to the same level and miss almost everything worth knowing about the week. The market had built on the Thanksgiving rebound before falling about 1.5% on Friday. The Nasdaq declined about 2.4% that session, while the Dow fell about 0.8%. Where the indices finished and what it took to get there are different pieces of information.",
+      "Last week I wrote that a rebound should prompt a review of the assumptions behind an investment. The same exercise works after a reversal. If both the rally and the sell-off change your estimate of a company's prospects by the same amount as its share price, ask which facts about the business moved that far in so little time. Sometimes there is a good answer. This week, the market offered several different reasons for caution, and they are worth keeping separate.",
+    ],
+    table: {
+      headers: ["Index","Friday move"],
+      rows: [
+        ["S&P 500","-1.5%"],
+        ["Nasdaq Composite","-2.4%"],
+        ["Dow Jones","-0.8%"],
+      ],
+    },
+  },
+  {
+    heading: "The Friday sell-off had a centre",
+    body: [
+      "Associated Press reported that Nvidia and other AI-linked stocks led Friday's losses, while much of the market outside technology held up better. A broad index is valuable precisely because you do not have to choose every individual holding. But it is weighted by market value. The larger a business becomes, the more its price can move the index, regardless of whether the average company is having anything like the same day.",
+      "Owning several funds can leave you in much the same position. A broad-market fund, a technology fund and a growth fund can all hold the same large companies. What matters is the combined exposure across the funds, including exposure to shared customers and investment budgets. The useful question after Friday is how much of a portfolio needs the same group of businesses to keep spending.",
+    ],
+  },
+  {
+    heading: "The employment report changed a different assumption",
+    body: [
+      "The Bureau of Labor Statistics reported that U.S. nonfarm payroll employment was essentially unchanged in November, falling by 6,000, while unemployment changed little at 4.0%. That is a softer hiring picture than an expanding payroll count, but one release does not establish that a recession has begun. Payroll figures are estimates and can be revised. Subsequent reports will help distinguish a quiet month from a broader change in hiring.",
+      "Treasury yields eased after the release, according to Associated Press. There are two effects to consider when growth looks softer. Lower yields can increase the present value of future profits. If weaker hiring eventually means weaker demand, the profits being valued may also be smaller. A retailer or staffing business can feel the second effect well before lower borrowing costs help the first. The reaction depends on how the company earns its money and how soon it needs financing.",
+    ],
+  },
+  {
+    heading: "Follow the customer through the AI trade",
+    body: [
+      "For an infrastructure supplier, a customer's investment appears as an order. For the customer placing it, the same transaction is an expense or capital commitment that needs to earn its way back over time. Both can describe the order as progress, but the supplier can collect revenue before the customer knows whether the investment was worthwhile. Several strong quarters for the supplier can therefore coexist with an unanswered question about the customer's return.",
+      "A useful way to test the case is to distinguish an order, its financing and the next order. An announced project tells you something about demand. Committed financing gives you more reason to expect it to proceed. A repeat order backed by cash earned using the first installation would tell you more about whether the programme can support itself. A long-term forecast becomes vulnerable when it treats all three as equally certain.",
+    ],
+  },
+  {
+    heading: "What to watch next",
+    body: [
+      "The Federal Reserve's December meeting is scheduled for December 8 and 9. One decision matters less to me than the assumptions it leaves companies planning around. A borrower that needs to refinance soon has to work with the terms available from lenders, including the premium it pays above government yields. If the economic outlook weakens, that premium can rise even as Treasury yields fall. Watching the government rate alone can give the wrong impression about the cost of funding a specific business.",
+      "For companies investing heavily, I would read the next earnings releases with particular attention to cash after capital spending and to any change in payment terms or purchase commitments. An improving cash position without slower investment would strengthen the case that demand is funding the build-out. A widening gap between reported growth and cash available to owners would make me look more closely at how long management can carry the investment before customers start paying it back.",
+    ],
+  },
+  {
+    heading: "One lesson",
+    body: [
+      "Stress-test the assumptions that can go wrong together. Imagine a company whose expected operating cash flow falls just as a debt maturity approaches. If you model weaker sales with easy refinancing, then expensive refinancing with healthy sales, each scenario might look manageable. The business has to survive the version in which both happen at once. Running that third case can tell you more about the downside than making either of the first two forecasts more precise.",
+      "A weekly market close is a useful record of where prices ended. It can be a poor guide to which assumptions became more fragile along the way. This week, a nearly unchanged index gave investors a chance to separate the strength of AI demand, the durability of hiring and the cost of financing. Those questions will matter long after the weekly return has disappeared into a chart.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "balance-sheet-017-what-a-flat-week-hid",
+    title: "Balance Sheet #017: What a Flat Week Hid",
+    cardTitle: "Issue 017: What a Flat Week Hid",
+    category: "Finance",
+    series: "Balance Sheet",
+    issueNumber: 17,
+    weekCovered: "Week of November 30 to December 4, 2026",
+    weekEnding: "2026-12-04",
+    featured: true,
+    excerpt: "The S&P 500 finished almost unchanged after a sharp Friday sell-off. Look beneath the weekly close and two different risks come into view.",
+    metaTitle: "Balance Sheet #017: What a Flat Week Hid",
+    metaDescription: "The S&P 500 finished almost unchanged after a sharp Friday sell-off. Look beneath the weekly close and two different risks come into view.",
+    date: "2026-12-07",
+    readingTime: estimateReadingTime("Balance Sheet #017: What a Flat Week Hid", balanceSheetIssue017Sections),
+    author: "Ricky Recalcati",
+    sections: balanceSheetIssue017Sections,
+    sources: [
+      { title: "Associated Press, December 4 market closes", href: "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06" },
+      { title: "Associated Press, Friday's technology sell-off and hiring report", href: "https://apnews.com/article/241e864d287230b0b68d809d508db46d" },
+      { title: "Bureau of Labor Statistics, November 2026 employment situation", href: "https://www.bls.gov/news.release/archives/empsit_12042026.htm" },
+      { title: "Federal Reserve, FOMC meeting calendars", href: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" },
+    ],
+    relatedContent: [
+      { title: "Balance Sheet #016: What a Rebound Can Tell You", href: "/articles/balance-sheet-016-what-a-rebound-can-tell-you", description: "How to distinguish a broad rally from an improvement in the underlying businesses." },
+    ],
+  },
   {
     slug: "visa-price-of-staying-on-the-payment-route",
     title: "Visa and the Price of Staying on the Payment Route",
