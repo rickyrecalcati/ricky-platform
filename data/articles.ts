@@ -2076,7 +2076,78 @@ const balanceSheetIssue017Sections: ArticleContentSection[] = [
   },
 ];
 
+const cintasBusinessBreakdownSections: ArticleContentSection[] = [
+  {
+    heading: "The next stop is where the economics change",
+    body: [
+      "A customer hiring someone to clean and replace work uniforms is buying a recurring service. Cintas has to furnish garments, collect them, wash and repair them, and deliver them again. The customer gets a predictable routine. Cintas gets another stop on a route whose economics depend in large part on what is already nearby.",
+      "Two customers with identical invoices can produce different returns. One is on a street the driver already visits. The other requires a detour and extra time at the dock. A competitor can buy the same van and install the same washing equipment, but it cannot buy a productive route one isolated account at a time without carrying the cost of filling in the gaps.",
+    ],
+  },
+  {
+    heading: "How the money comes in",
+    body: [
+      "Cintas says more than 95% of revenue comes from servicing customers at their premises. Its largest segment, Uniform Rental and Facility Services, generated $8.62 billion of the company's $11.26 billion in fiscal 2026 revenue. The company also supplies businesses with services such as first aid and fire protection. Those categories have their own labour and servicing requirements, so selling another service to an existing customer does not necessarily mean putting it on the same truck.",
+      "The advantage is partly distribution and partly familiarity. Finding a new account takes time even when the customer is close by. An existing relationship gives the company a place to start, and repeat visits can reveal problems the customer would otherwise have to source separately. Whether that leads to better margins depends on how the extra work is delivered and paid for.",
+    ],
+  },
+  {
+    heading: "What the financial statements can tell you",
+    body: [
+      "Fiscal 2026 revenue rose 8.9%. In the fourth quarter ended May 31, operating income was 23.2% of revenue, up from 22.4% a year earlier. The following quarter, ended August 31, revenue reached $3.01 billion, up 10.9%. These figures tell us the scale of the business and how profitability changed in one quarter. They do not isolate the profit on a route or tell us how much of the gain came from route density.",
+      "Operating leverage can work in reverse. If a customer reduces headcount, a stop may still require a visit even though fewer garments are billed. If several nearby accounts leave, the driver may cover much of the same distance for less revenue. The resilience investors are buying rests in part on the ability to replace that volume and keep existing customers without giving away the economics in the renewal.",
+    ],
+  },
+  {
+    heading: "Why the UniFirst proposal matters",
+    body: [
+      "Cintas disclosed a proposed acquisition of UniFirst valued at about $5.5 billion. In December, Cintas said U.S. and Canadian competition authorities were seeking to block it. The attraction is easy to understand: if operations overlap, a buyer may see opportunities to serve nearby customers from a more efficient network. The same overlap raises a separate question about how many alternatives those customers would have.",
+      "I would assess the shares first without assuming the transaction closes. If it does, the relevant return is what remains after the acquisition price, financing, integration and any conditions imposed on the deal. If it does not, investors still need to ask what Cintas earns by adding accounts to its existing network and how much capital that growth requires.",
+    ],
+  },
+  {
+    heading: "The case for owning it and the case for waiting",
+    body: [
+      "The ownership case rests on Cintas earning more from its existing route footprint over time. If it can add nearby customers, hold service quality and renew accounts at prices that cover higher costs, it can grow without duplicating every part of its infrastructure. A stronger case would show up in organic growth and cash generation after the spending needed to maintain the network.",
+      "Waiting can make sense when the price already assumes smooth growth and steadily improving margins. For an existing holder, persistent deterioration in organic growth or cash conversion alongside continued heavy investment would be a reason to revisit the thesis. A deal that adds revenue but needs expensive financing or years of integration can also weaken the case even if the underlying routes remain attractive.",
+    ],
+  },
+  {
+    heading: "The price still has to work",
+    body: [
+      "To separate the business from the stock, consider a hypothetical purchase at 30 times normalised earnings and a sale five years later at 25 times earnings. Even with earnings per share growing 10% annually, the share price would compound at about 6% a year before dividends. Those are illustrative assumptions, with no claim about today's market price. They show how much a change in what others will pay can absorb otherwise healthy operating growth.",
+      "The most useful evidence will be fairly ordinary: how much revenue grows before acquisitions, what happens to margins when accounts or staffing patterns change, and how much cash remains after keeping plants, trucks and the service network in good shape. The operating advantage becomes more convincing when new stops improve the economics of the route. The investment becomes more convincing when the price gives you room for that improvement to take longer than expected.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "cintas-economics-of-the-next-stop",
+    title: "Cintas and the Economics of the Next Stop",
+    excerpt: "Cintas makes money servicing businesses along recurring routes. The investment case depends on what each new stop adds and what investors pay for it.",
+    category: "Business",
+    series: "Business Breakdown",
+    seriesDescription: "A weekly analysis of the strategy, economics and operating decisions behind notable companies.",
+    tags: ["Cintas", "Operations", "Strategy", "Investing"],
+    featured: true,
+    metaTitle: "Cintas and the Economics of the Next Stop",
+    metaDescription: "Cintas makes money servicing businesses along recurring routes. The investment case depends on what each new stop adds and what investors pay for it.",
+    date: "2026-12-09",
+    readingTime: estimateReadingTime("Cintas and the Economics of the Next Stop", cintasBusinessBreakdownSections),
+    author: "Ricky Recalcati",
+    sections: cintasBusinessBreakdownSections,
+    sources: [
+      { title: "Cintas fiscal 2026 Form 10-K", href: "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm" },
+      { title: "Cintas fiscal 2026 fourth-quarter and full-year results", href: "https://www.sec.gov/Archives/edgar/data/723254/000072325426000025/ex992026-5x31.htm" },
+      { title: "Cintas fiscal 2027 first-quarter results", href: "https://www.sec.gov/Archives/edgar/data/723254/000072325426000044/ex992026-8x31.htm" },
+      { title: "Cintas statement on regulatory challenges to the UniFirst deal", href: "https://www.cintas.com/about/newsroom/details/news/2026/12/03/cintas-comments-on-regulatory-actions-to-block-proposed-acquisition-of-unifirst/" },
+    ],
+    relatedContent: [
+      { title: "Why Costco Is Harder to Copy Than It Looks", href: "/articles/why-costco-is-harder-to-copy-than-it-looks", description: "How a connected set of operating choices creates an advantage." },
+      { title: "Visa and the Price of Staying on the Payment Route", href: "/articles/visa-price-of-staying-on-the-payment-route", description: "The economics of gaining and keeping volume on a network." },
+    ],
+  },
   {
     slug: "balance-sheet-017-what-a-flat-week-hid",
     title: "Balance Sheet #017: What a Flat Week Hid",
