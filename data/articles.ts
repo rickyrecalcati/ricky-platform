@@ -2121,7 +2121,78 @@ const cintasBusinessBreakdownSections: ArticleContentSection[] = [
   },
 ];
 
+const balanceSheetIssue018Sections: ArticleContentSection[] = [
+  {
+    heading: "The week in markets",
+    body: [
+      "The S&P 500 fell 2.9% on Thursday and recovered just 0.3% on Friday. The week's two most important pieces of economic news pointed in different directions. On Wednesday the Federal Reserve raised its policy rate. On Thursday the Bureau of Labor Statistics reported that consumer prices had fallen in November. It would be tempting to put those announcements on opposite sides of a ledger and call them a wash. They describe different things: what households paid last month and what short-term money costs now.",
+      "The small Friday rebound is worth keeping in proportion. A portfolio that starts at $100, loses 2.9% and then gains 0.3% sits near $97.39. That is a better finish than Thursday's close, but it does little to restore the week. When reading market coverage, check the period behind each number before deciding how much the picture has changed.",
+    ],
+  },
+  {
+    heading: "What got cheaper",
+    body: [
+      "Headline U.S. CPI fell 0.1% in November on a seasonally adjusted basis. Gasoline fell, while the index excluding food and energy rose 0.2%. Shelter rose 0.4%. Over twelve months, headline inflation was 3.7% and core inflation was 2.9%. The monthly decline is good news for someone filling a tank. It is less informative about a household whose rent is going up or a business buying services whose costs have not eased.",
+      "There is a useful parallel in company accounts. An operator can see total expenses fall because fuel became cheaper while wages and occupancy costs keep rising. The total is correct, but budgeting next year from that headline would miss which savings could reverse and which costs are embedded in the operation. November's inflation release deserves the same reading.",
+    ],
+  },
+  {
+    heading: "What the Fed actually changed",
+    body: [
+      "The Federal Reserve raised its target range by a quarter point to 4.00% to 4.25% on December 9. The decision came before the CPI release. The two events therefore cannot tell us how the committee would have voted after seeing the report. They do leave a clear starting point for the next discussion: a higher policy rate and a month in which headline and core prices moved in opposite directions.",
+      "A quarter-point increase does not pass through to every borrower in the same way. A company with fixed-rate debt due in several years may see very little immediate change in its interest bill. A business renewing a short-term facility has to negotiate at current rates. The difference matters more to owners than a general statement that higher rates are bad for equities.",
+    ],
+  },
+  {
+    heading: "The financing question behind AI",
+    body: [
+      "Issue 017 looked at the customer on the other side of an infrastructure order. This week the same question applies to the funding behind it. A supplier may book revenue as equipment is delivered, while the buyer has to keep financing the installation until the customers using it pay enough to support the investment. Both can report growth during that period, although they are taking very different risks.",
+      "For a thought experiment, take two operators building identical facilities. One can cover the spending with cash from profitable existing customers. The other has to refinance before the facility reaches its expected utilisation. They may post the same sales growth once the facility opens. If financing gets more expensive or the ramp takes longer, their owners face very different outcomes. This is where I would start when comparing businesses exposed to the same infrastructure boom.",
+    ],
+  },
+  {
+    heading: "What to watch next",
+    body: [
+      "For inflation, I would look for improvement across several releases and beyond the categories that can swing month to month. For businesses, the evidence is in financing terms, capital commitments and cash generated after investment. A lower interest rate on a government benchmark is helpful only to the extent that a particular borrower can actually secure better terms. Access to funding and its price are separate questions.",
+      "The next reporting cycle should also help distinguish projects already paying their way from those that still depend on new capital. I would give more weight to repeat customer spending and cash collections than to a rising tally of announcements. A project can make sense on paper and still disappoint owners if it needs funding on terms they did not account for.",
+    ],
+  },
+  {
+    heading: "One lesson",
+    body: [
+      "Put the financing date on the same page as the operating forecast. A forecast might show a project becoming profitable in year three while the debt supporting it comes due in year two. Both statements can be true, but somebody has to fund the gap. Write down what it would cost to bridge it and how much could be lost if the company had to raise equity instead.",
+      "That exercise is more useful than trying to guess the next rate decision precisely. It shows where a change in rates can reach the business, what management can do about it and how much of the risk sits with existing owners. The price of money matters most on the day you need it.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "balance-sheet-018-cheaper-gas-dearer-money",
+    title: "Balance Sheet #018: Cheaper Gas, Dearer Money",
+    cardTitle: "Issue 018: Cheaper Gas, Dearer Money",
+    category: "Finance",
+    series: "Balance Sheet",
+    issueNumber: 18,
+    weekCovered: "Week of December 7-11, 2026",
+    weekEnding: "2026-12-11",
+    featured: true,
+    excerpt: "A softer inflation headline followed a Fed rate increase. The gap between cheaper gasoline and dearer money matters most for businesses that need to refinance.",
+    metaTitle: "Balance Sheet #018: Cheaper Gas, Dearer Money",
+    metaDescription: "A softer inflation headline followed a Fed rate increase. The gap between cheaper gasoline and dearer money matters most for businesses that need to refinance.",
+    date: "2026-12-15",
+    readingTime: estimateReadingTime("Balance Sheet #018: Cheaper Gas, Dearer Money", balanceSheetIssue018Sections),
+    author: "Ricky Recalcati",
+    sections: balanceSheetIssue018Sections,
+    sources: [
+      { title: "Associated Press, December 11 market closes", href: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" },
+      { title: "Federal Reserve, December 9 policy statement", href: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" },
+      { title: "Bureau of Labor Statistics, November consumer prices", href: "https://www.bls.gov/news.release/archives/cpi_12102026.htm" },
+    ],
+    relatedContent: [
+      { title: "Balance Sheet #017: What a Flat Week Hid", href: "/articles/balance-sheet-017-what-a-flat-week-hid", description: "Why investors should stress-test weaker sales and tighter financing together." },
+    ],
+  },
   {
     slug: "cintas-economics-of-the-next-stop",
     title: "Cintas and the Economics of the Next Stop",
