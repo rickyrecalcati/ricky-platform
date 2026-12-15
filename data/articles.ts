@@ -2166,7 +2166,75 @@ const balanceSheetIssue018Sections: ArticleContentSection[] = [
   },
 ];
 
+const adobeBusinessBreakdownSections: ArticleContentSection[] = [
+  {
+    heading: "The work left after the first draft",
+    body: [
+      "A designer can generate an image in seconds and still spend the afternoon getting it approved, correcting the typography and preparing files for six different placements. The speed of the first step matters, but the person paying for the work also cares about the last one. Adobe's investment case depends on how much of that remaining work stays inside the tools it sells.",
+      "This creates an unusual competitive question. A new product can win the first five minutes of a creative task and leave Adobe with the rest. That might reinforce demand for Adobe's editing tools. It might also let the competitor become the place where users start, organise and ultimately finish more of their work. Which outcome prevails depends on the customer and the job.",
+    ],
+  },
+  {
+    heading: "Where Adobe earns its money",
+    body: [
+      "Adobe sells subscriptions that cover creative work, documents and marketing workflows. Creative Cloud tools such as Photoshop and Illustrator sit alongside Acrobat and a business that helps enterprises manage customer experiences. An established production team may have shared files, trained staff and approval routines built around its tools. A freelancer producing a handful of social posts may have fewer reasons to keep paying for the same suite.",
+      "The distinction matters more than a headline user count. If an enterprise adds another team on a paid plan, that can be commercially different from a casual user trying a free generator. Adobe's December 9 results put fourth-quarter revenue at $6.87 billion, up 11% year over year. That is evidence of a growing company at the end of fiscal 2026. It leaves open which customers will pay more once capable alternatives are readily available.",
+    ],
+  },
+  {
+    heading: "The economics of the next generation",
+    body: [
+      "Management said that revenue from products it defines as AI-first exceeded $450 million in fiscal 2026. That is useful evidence of paid demand under Adobe's definition. It does not tell an investor what each generation costs, or how often AI spending replaces an existing purchase. I would treat the figure as one measure of adoption and look to consolidated margins and cash generation for evidence that adoption is profitable.",
+      "Here is a simple illustration. Suppose a tool brings in $10 more per customer each month and uses $4 in incremental computing and support costs. The extra contribution is $6 before other costs. If that same tool has to be included in the existing price to keep customers, its contribution depends on the revenue it prevents from leaving. Adobe can benefit in either case, but the second is harder for an outside investor to measure and offers less obvious room for price increases.",
+    ],
+  },
+  {
+    heading: "What cash buys",
+    body: [
+      "Management reported $10.45 billion of operating cash flow for the year and said Adobe spent $8.84 billion buying back 34.2 million shares. Operating cash flow is measured before capital expenditure. A repurchase can increase each remaining share's claim on the business, but the cash cannot then be used to improve products, buy capabilities or weather a period of weaker growth.",
+      "Adobe also flagged that an extra week in fiscal 2027 is expected to add approximately $520 million to reported revenue. When the next set of numbers arrives, I would account for that calendar difference before judging whether underlying demand has accelerated. A bigger reported number can be entirely real and still say less about customers than the headline suggests.",
+    ],
+  },
+  {
+    heading: "The case for owning it and the case for waiting",
+    body: [
+      "The case for owning Adobe rests on customers saving time across the whole job. A team that can generate options, make precise edits and hand over production files without rebuilding the workflow has a reason to keep the subscription. Evidence that paid adoption is spreading while margins and cash generation hold up would make that case stronger.",
+      "Waiting makes sense when the price requires renewed growth that the financial statements have yet to establish. An existing holder might revisit the thesis if paid creative growth slows and margins weaken as usage rises. That combination would suggest that Adobe is paying to keep pace while customers capture more of the savings. A decline in the share price alone would not answer whether those economics had improved.",
+    ],
+  },
+  {
+    heading: "A valuation check",
+    body: [
+      "Consider a hypothetical purchase at 20 times normalised earnings and a sale five years later at 16 times earnings. If earnings per share grow 8% annually, the share price compounds at about 3.3% a year before dividends. Those are illustrative assumptions, not market quotes or a forecast. They show how slower growth expectations at the end of the holding period can offset much of the gain in earnings.",
+      "The evidence I would watch is whether people who start work with AI are willing to pay Adobe to finish it, and whether adding that work improves the economics after computing costs. The moment a customer chooses where to finish a file can tell investors more than the moment they generate their first one.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "adobe-price-of-a-finished-file",
+    title: "Adobe and the Price of a Finished File",
+    excerpt: "Adobe can put AI inside the tools customers already pay for. The investment case depends on whether that makes the subscription more valuable over time.",
+    category: "Business",
+    series: "Business Breakdown",
+    seriesDescription: "A weekly analysis of the strategy, economics and operating decisions behind notable companies.",
+    tags: ["Adobe", "Software", "Artificial Intelligence", "Investing"],
+    featured: true,
+    metaTitle: "Adobe and the Price of a Finished File",
+    metaDescription: "Adobe can put AI inside the tools customers already pay for. The investment case depends on whether that makes the subscription more valuable over time.",
+    date: "2026-12-16",
+    readingTime: estimateReadingTime("Adobe and the Price of a Finished File", adobeBusinessBreakdownSections),
+    author: "Ricky Recalcati",
+    sections: adobeBusinessBreakdownSections,
+    sources: [
+      { title: "Adobe fiscal 2026 fourth-quarter and full-year results", href: "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm" },
+      { title: "Adobe fiscal 2026 fourth-quarter earnings call", href: "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q4fy26-transcript.pdf" },
+    ],
+    relatedContent: [
+      { title: "Why Figma's Business Looks Stronger Than Its Stock", href: "/articles/why-figmas-business-looks-stronger-than-its-stock", description: "How collaborative work affects software adoption and valuation." },
+    ],
+  },
   {
     slug: "balance-sheet-018-cheaper-gas-dearer-money",
     title: "Balance Sheet #018: Cheaper Gas, Dearer Money",
