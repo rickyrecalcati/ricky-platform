@@ -2211,7 +2211,95 @@ const adobeBusinessBreakdownSections: ArticleContentSection[] = [
   },
 ];
 
+const balanceSheetIssue019Sections: ArticleContentSection[] = [
+  {
+    heading: "The week in markets",
+    body: [
+      "The final full trading week of the year began with more selling and finished with a substantial recovery. The S&P 500 closed at 7,301.33, gaining 3.3% over the week. The Nasdaq gained 5.5%, while the Dow and Russell 2000 rose more modestly. After a difficult start to December, investors had reason to welcome those numbers. They also had reason to look at what had changed beneath them.",
+      "The difference between the Nasdaq and the broader market deserves attention. A portfolio concentrated in technology can experience a very different week from one spread across businesses whose customers and investment requirements are unrelated. The rebound tells us that prices recovered. It does not establish that the future cash flows behind every participating stock improved in the same proportion.",
+    ],
+    table: {
+      headers: ["Index", "Friday close", "Weekly move"],
+      rows: [
+        ["S&P 500", "7,301.33", "+3.3%"],
+        ["Nasdaq Composite", "24,888.18", "+5.5%"],
+        ["Dow Jones", "49,574.63", "+1.2%"],
+        ["Russell 2000", "2,687.17", "+1.5%"],
+      ],
+    },
+  },
+  {
+    heading: "Micron supplied the better question",
+    body: [
+      "Micron published its first-quarter fiscal 2027 results on December 17. Revenue reached $63.6 billion, compared with $13.6 billion a year earlier, and reported gross margin was 86.7%. Those are extraordinary figures for a manufacturer. Management expects another record quarter, yet the shares fell 6.2% on Friday, according to Associated Press reporting carried by The Washington Post.",
+      "The contrast between the results and the share price is a useful reminder of what a shareholder actually buys. The quarter belongs to the past by the time its results arrive. The share price represents a claim on many future quarters. If the previous price already assumed exceptional growth, a very good result can still leave investors questioning how much of that growth remains ahead. We cannot establish every seller's motive from the price move alone.",
+    ],
+  },
+  {
+    heading: "Why extraordinary margins attract capital",
+    body: [
+      "Memory production requires factories, specialised equipment, engineering expertise and time. When demand runs ahead of the supply of suitable products, existing capacity can become extraordinarily valuable. A supplier can earn much more on output it is already equipped to produce than on output that requires a new plant. The profitability of the next investment depends on what the market looks like when that capacity is ready.",
+      "That delay creates a difficult capital allocation decision. The evidence available when management considers expansion is often evidence of scarcity. The investment itself may contribute to ending the scarcity. If competitors are responding to comparable incentives, the industry can become better equipped to serve customers at the same time as the return on each additional unit of capacity falls. Strong demand and weaker supplier margins can coexist.",
+    ],
+  },
+  {
+    heading: "What cash adds to the picture",
+    body: [
+      "Micron disclosed adjusted free cash flow of about $36.5 billion for the quarter and a $36 billion increase to its repurchase authorisation on December 17. Adjusted free cash flow is a company-defined measure, and a repurchase authorisation gives management scope to spend without obliging it to spend the entire amount. Still, both figures help illustrate the amount of capital now available to the business.",
+      "For an owner, the next question is what that capital can earn. Management may need to invest in technology and capacity to remain competitive, hold cash against a less favourable market, or return funds to shareholders. Repurchases deserve particular attention because a business can generate excellent cash returns from its operations and use that cash to buy shares whose price assumes those returns will continue indefinitely. The return on the repurchase depends on the price and the earnings that ultimately prove sustainable.",
+    ],
+  },
+  {
+    heading: "The difference between a cheap multiple and a cheap business",
+    body: [
+      "Consider an illustrative manufacturer earning $40 per share in an unusually profitable year. At a hypothetical price of $400, its earnings multiple is ten. If sustainable earnings turn out to be closer to $20, the same purchase price represents twenty times that earnings base. The number printed beside the current share price may look low even though the underlying assumption is demanding.",
+      "The opposite is also possible. An analyst who assumes that every cyclical business must return to its old margins may underestimate a structural improvement in the products it sells or the value customers place on them. This is why I would compare changes in product mix, customer commitments and capacity alongside profitability. The purpose is to understand how much of today's economics can persist through different market conditions, rather than automatically applying an historical average.",
+    ],
+  },
+  {
+    heading: "What to watch next",
+    body: [
+      "The holiday period will offer fewer regular trading sessions, making it worth separating the daily price changes from the next substantive evidence on these businesses. For memory suppliers I would examine their subsequent capacity plans, the cost of bringing new production on stream and whether orders convert into cash on the terms investors expected. For their customers, I would continue following the economics of the infrastructure purchases themselves.",
+      "There is a financing question here too. As we discussed in Issue 018, a business must get from spending to cash generation before its financing runs out. When the supplier is earning an exceptional margin, somebody further along the chain is paying it. Evidence that those customers can earn adequate returns on their own capital would strengthen the case for sustained demand.",
+    ],
+  },
+  {
+    heading: "One lesson",
+    body: [
+      "When assessing a cyclical business, write down what you believe it might earn under three different conditions: scarcity, balanced supply and excess supply. Then work out what the current price requires in each case. This keeps a single remarkable quarter from silently becoming the basis for every year in a valuation model.",
+      "The exercise is useful even when a company is performing brilliantly. It forces a distinction between the results that have already been earned and the results you are paying to receive. The better the current quarter looks, the more important that distinction becomes.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "balance-sheet-019-when-record-earnings-are-not-enough",
+    title: "Balance Sheet #019: When Record Earnings Are Not Enough",
+    cardTitle: "Issue 019: When Record Earnings Are Not Enough",
+    category: "Finance",
+    series: "Balance Sheet",
+    issueNumber: 19,
+    weekCovered: "Week of December 14-18, 2026",
+    weekEnding: "2026-12-18",
+    featured: true,
+    excerpt: "Stocks rebounded, but Micron fell despite record results. The week's lesson is to distinguish a company's current profitability from the earnings a price assumes.",
+    metaTitle: "Balance Sheet #019: When Record Earnings Are Not Enough",
+    metaDescription: "Stocks rebounded, but Micron fell despite record results. The week's lesson is to distinguish a company's current profitability from the earnings a price assumes.",
+    date: "2026-12-21",
+    readingTime: estimateReadingTime("Balance Sheet #019: When Record Earnings Are Not Enough", balanceSheetIssue019Sections),
+    author: "Ricky Recalcati",
+    sections: balanceSheetIssue019Sections,
+    sources: [
+      { title: "Associated Press, December 18 market closes", href: "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac" },
+      { title: "Associated Press, December 18 market report", href: "https://www.washingtonpost.com/business/2026/12/17/stocks-markets-ai-oil-rates/bc6b4686-f9d7-11f1-bec4-04625276562d_story.html" },
+      { title: "Micron, fiscal 2027 first-quarter results", href: "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm" },
+    ],
+    relatedContent: [
+      { title: "Balance Sheet #018: Cheaper Gas, Dearer Money", href: "/articles/balance-sheet-018-cheaper-gas-dearer-money", description: "Why financing matters when operating returns take time to arrive." },
+      { title: "Why Broadcom Is No Longer Just a Chip Company", href: "/articles/why-broadcom-is-no-longer-just-a-chip-company", description: "A closer look at the economics of AI infrastructure." },
+    ],
+  },
   {
     slug: "adobe-price-of-a-finished-file",
     title: "Adobe and the Price of a Finished File",
