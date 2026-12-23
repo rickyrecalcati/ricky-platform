@@ -2272,7 +2272,86 @@ const balanceSheetIssue019Sections: ArticleContentSection[] = [
   },
 ];
 
+const copartBusinessBreakdownSections: ArticleContentSection[] = [
+  {
+    heading: "The business behind the damaged car",
+    body: [
+      "A car involved in an accident may be worth very little to its owner and quite a lot to someone who can recover its parts. Between those two people sits a surprisingly complicated business. An insurer has to move the vehicle somewhere secure, establish what can be sold and find buyers willing to pay for it. A buyer may be thousands of kilometres away and needs enough information to make a decision without inspecting the car in person.",
+      "Copart earns money by making that transfer possible. The auction is the part people see, but an insurer choosing a partner also cares about whether the vehicle will be collected, how long it will occupy a yard and what the final recovery will be after expenses. Each of those decisions affects the economics of settling a claim.",
+    ],
+  },
+  {
+    heading: "Where the revenue comes from",
+    body: [
+      "For the three months ended October 31, 2026, Copart reported $1.21 billion in total revenue. Of that, $1.02 billion was service revenue and $190 million came from vehicle sales. Those are economically different activities. Fees for facilitating a transaction can be earned without taking ownership of the car. Where Copart buys and subsequently sells vehicles, the purchase cost must also be considered.",
+      "That distinction helps explain why a higher revenue number alone can be misleading. A vehicle sold for $5,000 after being purchased for $4,000 contributes a different amount to the business from a $500 service fee earned while someone else retains ownership of the vehicle. Both examples are hypothetical. The relevant comparison is the money left once the costs of providing the service or selling the asset are covered.",
+    ],
+  },
+  {
+    heading: "Land is part of the competitive advantage",
+    body: [
+      "A digital marketplace can add a listing in seconds. A salvage vehicle still requires somewhere to sit. Copart's operations depend on the land, equipment and people that make collecting, storing and processing cars possible. A well-located yard can serve multiple insurers and make it easier to handle volume when arrivals are uneven. Finding suitable land and putting a facility into service takes time and capital.",
+      "The network also connects buyers who specialise in different kinds of cars. A dismantler may value parts that a rebuild specialist has little use for. An auction with more credible participants can improve the chance of finding the buyer to whom a particular vehicle is most valuable. For the seller, that can make the service worthwhile even when another provider advertises lower fees.",
+      "There is a trade-off in keeping additional yard capacity available. Space reserved for unexpected arrivals carries a cost before any new fees have been earned. A competitor optimising strictly for near-term utilisation might appear more efficient until its customers need extra capacity. The investment case depends on whether that reserve capacity earns enough over the cycle to justify its ongoing cost.",
+    ],
+  },
+  {
+    heading: "The latest quarter was a reminder about costs",
+    body: [
+      "The October 2026 quarter's service revenue rose 2.9% from the prior year. The consolidated operating margin, rounded in the filing, moved from 38% to 30%. Management attributed the modest U.S. service revenue increase partly to ACV, with lower volume offset in part by higher revenue per car. International growth benefited from both volume and revenue per car.",
+      "These are useful distinctions for an investor. A larger number of transactions, a better fee per transaction and a purchased revenue stream each have different implications for future returns. If volume declines, the costs of operating facilities may not decline at the same rate. A rising average fee can help, but it needs to be considered alongside the value provided to the seller and the cost of servicing the vehicle. I would follow these drivers over several quarters before extrapolating the change in margins.",
+    ],
+  },
+  {
+    heading: "The ACV deal changes the capital allocation question",
+    body: [
+      "Copart's quarterly filing identifies the acquisition of ACV and share repurchases as reasons for lower cash balances. Capital expenditure and acquisitions together amounted to approximately $1.81 billion during the quarter. That combined figure should not be read as spending on yards alone. In December, the company also announced an expansion of its revolving credit commitments to $1.75 billion.",
+      "An acquisition that extends the range of vehicles and buyers served by a marketplace may make the platform more valuable. But the return to owners still depends on the amount paid, the extra capital needed to integrate the operations and the cash the acquired business can generate after that investment. A credit facility gives management options. Its size offers no assurance that using it will create value.",
+      "I would want to see how management reports the acquired activity separately from the existing network. Otherwise, consolidated growth can obscure what has happened to the economics of the original salvage business. A company that has built an excellent operating model still has to demonstrate that the expertise behind it transfers to a different market.",
+    ],
+  },
+  {
+    heading: "The investment case",
+    body: [
+      "The case for owning Copart rests on insurers continuing to value dependable vehicle recovery and access to a broad pool of buyers. If existing facilities can support more profitable volume and the enlarged network improves outcomes for customers, additional investment could translate into greater cash generation. That case strengthens when service revenue and operating cash grow without requiring a disproportionate increase in capital.",
+      "Waiting or avoiding the shares may make sense if the valuation assumes a rapid recovery in margins alongside a successful acquisition. A holder should revisit the thesis if the original business loses volume persistently, the acquired operation needs more cash than expected, or additional borrowing leaves little flexibility when conditions change. Changes in accident frequency, repair economics and the value of salvaged vehicles can all affect the number and mix of cars coming into auctions.",
+    ],
+  },
+  {
+    heading: "What the price needs to allow for",
+    body: [
+      "Suppose an investor pays 25 times normalised earnings and the business grows earnings per share by 9% a year. If the shares trade at 20 times earnings five years later, the annualised share-price return would be roughly 4.2% before dividends. These are illustrative assumptions, not current market quotes or predictions. They demonstrate how a strong operating performance can be partly absorbed by the price originally paid.",
+      "Copart is worth studying because it illustrates how a marketplace can depend on real-world operating constraints. My interest would be in what each additional dollar of land, technology and acquisition spending produces in cash after the network has been maintained. A spacious yard is valuable to a customer when a car needs to be collected. It is valuable to an investor when the income earned from that space justifies the capital tied up in it.",
+    ],
+  },
+];
+
 export const articles: Article[] = [
+  {
+    slug: "copart-value-of-an-empty-parking-space",
+    title: "Copart and the Value of an Empty Parking Space",
+    excerpt: "Copart's online auctions rely on physical capacity. Its acquisition of ACV puts the returns on that network and the cost of expanding it back in focus.",
+    category: "Business",
+    series: "Business Breakdown",
+    seriesDescription: "A weekly analysis of the strategy, economics and operating decisions behind notable companies.",
+    tags: ["Copart", "Marketplaces", "Operations", "Investing"],
+    featured: true,
+    metaTitle: "Copart and the Value of an Empty Parking Space",
+    metaDescription: "Copart's online auctions rely on physical capacity. Its acquisition of ACV puts the returns on that network and the cost of expanding it back in focus.",
+    date: "2026-12-23",
+    readingTime: estimateReadingTime("Copart and the Value of an Empty Parking Space", copartBusinessBreakdownSections),
+    author: "Ricky Recalcati",
+    sections: copartBusinessBreakdownSections,
+    sources: [
+      { title: "Copart fiscal 2027 first-quarter Form 10-Q", href: "https://www.sec.gov/Archives/edgar/data/900075/000119312526492197/cprt-20261031.htm" },
+      { title: "Copart fiscal 2027 first-quarter results", href: "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm" },
+      { title: "Copart December financing announcement", href: "https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/d198529dex991.htm" },
+    ],
+    relatedContent: [
+      { title: "Cintas and the Economics of the Next Stop", href: "/articles/cintas-economics-of-the-next-stop", description: "How physical networks and capacity affect operating returns." },
+      { title: "How AppLovin Built an Ad Empire Without Owning the Audience", href: "/articles/how-applovin-built-an-ad-empire-without-owning-the-audience", description: "How auction marketplaces connect supply and demand." },
+    ],
+  },
   {
     slug: "balance-sheet-019-when-record-earnings-are-not-enough",
     title: "Balance Sheet #019: When Record Earnings Are Not Enough",
